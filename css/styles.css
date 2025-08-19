@@ -1,0 +1,822 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: white;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-content nav ol li a:hover {
+  color: blue;
+}
+ol {
+  display: flex;
+
+  text-decoration: none;
+  color: black;
+}
+li {
+  list-style: none;
+  text-decoration: none;
+  padding-left: 10px;
+}
+h1,
+h2,
+h3 {
+  text-shadow: 1px 2px 3px rgba(138, 136, 136, 0.993);
+}
+
+#menu{
+  display: none;
+  gap: 0.7em;
+  flex-direction: column;
+}
+.menu{
+  height: 0.1em;
+  background-color: black;
+  width: 2em;
+}
+.intro {
+  justify-content: flex-end;
+  background-image: url("../images/hero-section-bg.png");
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+}
+.box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5em;
+  margin-top: 1em;
+
+  /* margin-left: 5em; */
+  /* margin-right: 5em; */
+}
+.box-image {
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+.inside {
+  padding-left: 2em;
+  padding-right: 2em;
+  font-size: 1.6em;
+}
+
+.one {
+  border: 1px solid rgb(219, 217, 217);
+  border-radius: 5px;
+  text-align: center;
+  height: 20em;
+  box-shadow: 2px 5px 10px rgba(138, 136, 136, 0.993);
+}
+.two {
+  border: 1px solid rgb(219, 217, 217);
+  text-align: center;
+  box-shadow: 2px 5px 10px rgba(138, 136, 136, 0.993);
+  border-radius: 5px;
+  height: 20em;
+}
+.three {
+  border: 1px solid rgb(219, 217, 217);
+  text-align: center;
+  border-radius: 5px;
+  box-shadow: 2px 5px 10px rgba(138, 136, 136, 0.993);
+  height: 20em;
+}
+
+.right {
+  flex: 1;
+}
+.aboutus {
+  display: flex;
+  justify-content: space-between;
+  gap: 2em;
+  margin-top: 3em;
+  margin-left: 5em;
+  margin-right: 5em;
+}
+.aboutus-image {
+  background: url("../images/medical-clinic.jpg") no-repeat center center/cover;
+  flex: 1;
+}
+.aboutus-content {
+  flex: 1;
+}
+h1 {
+  margin-top: 2em;
+  margin-bottom: 1em;
+  font-size: 3.9em;
+  color: rgb(111, 0, 255);
+}
+h3 {
+  margin-bottom: 1em;
+}
+a {
+  color: black;
+  text-decoration: none;
+}
+#home {
+  color: blue;
+}
+
+#about {
+  background-color: rgb(0, 89, 255);
+  width: 15em;
+  height: 5em;
+  border-radius: 7px;
+  margin-right: 2em;
+  color: white;
+  border: none;
+  margin-bottom: 4em;
+  font-size: 1.2em;
+}
+#book {
+  background-color: rgb(0, 128, 96);
+  width: 18em;
+  height: 5em;
+  border-radius: 7px;
+  color: white;
+  border: none;
+  margin-bottom: 2em;
+  font-size: 1.2em;
+}
+#intro {
+  font-size: 2.5em;
+}
+.left {
+  width: 50%;
+}
+.read {
+  background-color: rgb(0, 110, 255);
+  width: 10em;
+  height: 3em;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  margin-top: 3em;
+  font-size: 1.2em;
+}
+.us {
+  color: rgb(0, 128, 96);
+  font-size: 3em;
+  margin-bottom: 0.3em;
+}
+#us {
+  color: rgb(0, 110, 255);
+}
+h3 {
+  color: rgb(0, 110, 255);
+}
+.patients {
+  text-align: center;
+  width: 50%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.avatar {
+  align-items: center;
+  justify-content: center;
+}
+.blue {
+  border-radius: 50%;
+  background-color: rgb(0, 153, 255);
+  border: 1px solid rgb(0, 153, 255);
+  height: 2em;
+  width: 2em;
+}
+.green {
+  border-radius: 50%;
+  height: 2em;
+  background-color: rgb(0, 128, 111);
+  border: 1px solid rgb(0, 128, 111);
+  width: 2em;
+}
+.form {
+  background-image: url("../images/contact-section-bg.png");
+  height: 40em;
+  display: block;
+  background-size: cover;
+  background-position: center center;
+}
+.images {
+  display: block;
+  justify-content: space-between;
+  margin-left: 2em;
+}
+.social {
+  display: flex;
+  gap: 2em;
+  margin-left: 1em;
+}
+
+textarea {
+  height: 10em;
+  width: 50em;
+  border: none;
+  margin-left: 5em;
+}
+#name {
+  height: 4em;
+  width: 50em;
+  margin-left: 5em;
+  margin-bottom: 3em;
+  margin-top: 4em;
+  border: none;
+}
+#email {
+  height: 4em;
+  width: 50em;
+  border: none;
+  margin-bottom: 2em;
+  margin-left: 5em;
+}
+#subject {
+  height: 4em;
+  width: 50em;
+  border: none;
+  margin-bottom: 2em;
+  margin-left: 5em;
+}
+.submit {
+  margin-left: 5em;
+  width: 7em;
+  height: 3em;
+  border-radius: 5px;
+}
+#surgery {
+
+  font-size: 1.5em;
+}
+#lucy {
+  color: rgb(0, 110, 255);
+  font-size: 2em;
+  margin-top: 3em;
+  margin-bottom: 0.5em;
+}
+#hear {
+  font-size: 3em;
+  color: rgb(0, 110, 255);
+  margin-bottom: 1em;
+  text-align: center;
+}
+#we {
+  color: rgb(0, 128, 111);
+}
+.dots {
+  gap: 2em;
+  display: flex;
+  margin-left: 52em;
+  margin-bottom: 6em;
+}
+#Thousands {
+  font-size: 3em;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+.Thousands {
+  color: rgb(0, 128, 111);
+}
+.info {
+  font-size: 2.1em;
+}
+p {
+  padding-bottom: 1em;
+}
+.links {
+  padding-bottom: 1em;
+  font-size: 1.2em;
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.address div {
+  display: flex;
+  gap: 0.5em;
+}
+.final {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3em;
+}
+.btn {
+  width: 12em;
+  height: 3em;
+  margin-left: 3.3em;
+  margin-top: 4em;
+  background-color: rgb(0, 89, 255);
+  border-radius: 7px;
+  border: none;
+  font-size: 1.2em;
+  color: white;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+  padding-left: 2em;
+  padding-top: 0.5em;
+  border-radius: 5px;
+}
+
+.final p:hover {
+  color: blue;
+}
+#quote-left {
+  margin-bottom: 2em;
+}
+#quote-right{
+  align-self: flex-end;
+}
+
+/* Media Queries */
+@media (max-width:1024px) {
+h1{
+  font-size: 4em;
+}
+.intro{
+  height: 55em;
+}
+#intro{
+font-size: 1.8em;
+}
+#about{
+font-size: 1em;
+height: 3.4em;
+width:10em ;
+
+}
+#book{
+  font-size:1em ;
+  height: 3.4em;
+  width: 12em;
+}
+.box{
+  /* height: 30em; */
+  /* background-color: red; */
+}
+.one{
+  height: 25em;
+  margin-top: 2em;
+}
+.two{
+height: 25em;
+  margin-top: 2em;
+}
+.three{
+height: 25em;
+  margin-top: 2em;
+}
+h3{
+  font-size: 1.5em;
+}
+.inside{
+  font-size: 1.1em;
+}
+.info{
+  font-size: 1.1em;
+}
+#Thousands{
+  font-size: 2em;
+}
+#lucy{
+  font-size: 1.5em;
+}
+.dots{
+  width: 50%;
+  margin: 1em auto;
+  /* background-color: red; */
+}
+.blue{
+  margin-left: 3em;
+}
+#hear{
+  font-size: 2em;
+}
+#name{
+  width: 70%;
+}
+#subject{
+   width: 70%;
+}
+#email{
+ width: 70%;
+}
+textarea{
+ width: 70%;
+ margin-left: 5.9em;
+}
+.btn{
+  margin-left: 3.8em;
+}
+
+}
+@media (max-width:840px) {
+  h1{
+    font-size: 3em;
+  }
+  h3{
+    font-size: 1em;
+  }
+  h4{
+    font-size: 1.5em;
+  }
+  .info{
+    font-size: 1em;
+  }
+  .inside{
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 810px) {
+  #menu{
+    display: none;
+    gap: 0.5em;
+    flex-direction: column;
+  }
+  .menu{
+    width: 1em;
+
+  }
+
+
+  .left {
+    width: 60%;
+  }
+  h1 {
+    font-size: 3rem;
+  }
+
+  #intro {
+    font-size: 1rem;
+  }
+  ol {
+    font-size: 0.7em;
+  }
+  .logo {
+    width: 10em;
+  }
+  #about {
+    height: 3em;
+    font-size: 1em;
+    width: 7em;
+  }
+  #book {
+    height: 3em;
+    font-size: 1em;
+    width: 9em;
+  }
+  .intro {
+    height: 40em;
+  }
+  .one {
+    height: 15em;
+  }
+  .two {
+    height: 15em;
+  }
+  .three {
+    height: 15em;
+  }
+  .box-image {
+    width: 3em;
+  }
+  .inside {
+    font-size: 0.7em;
+  }
+  h3 {
+    font-size: 1em;
+  }
+  .info {
+    font-size: 1em;
+    margin-bottom: 2em;
+  }
+  .us {
+    font-size: 1em;
+  }
+  .read {
+    height: 2em;
+    width: 7em;
+    font-size: 1em;
+  }
+  .avatar-1{
+width: 130px;
+  }
+  .avatar-2{
+    width: 100px;
+  }
+  #Thousands {
+    font-size: 1.7em;
+  }
+  #surgery {
+    font-size: 1em;
+  
+  }
+  
+  #lucy {
+    font-size: 1em;
+    width: 60%;
+    margin: 1em auto;
+  }
+  .dots {
+    width: 40%;
+    margin:  1em auto;
+    /* background-color: red; */
+  }
+  #hear {
+    font-size: 1.7em;
+  }
+  .blue {
+    height: 0.8em;
+    width: 0.8em;
+    margin-left: 1.5em;
+  }
+  .green {
+    height: 0.8em;
+    width: 0.8em;
+  }
+  .down {
+    width: 10em;
+  }
+  #down {
+    width: 1.8em;
+  }
+  .Departments p {
+    padding-bottom: 0.5em;
+    font-size: 0.7em;
+  }
+  .quick p {
+    font-size: 0.7em;
+    padding-bottom: 0.5em;
+  }
+  .links {
+    font-size: 0.9em;
+  }
+  .address span {
+    font-size: 0.7em;
+    gap: 0.1em;
+  }
+  .form {
+    height: 40em;
+  }
+  #name {
+    height: 3em;
+    width: 30em;
+  }
+  #email {
+    width: 30em;
+    height: 3em;
+  }
+  #subject {
+    height: 3em;
+    width: 30em;
+  }
+  textarea {
+    height: 10em;
+    width: 34em;
+    margin-left: 5.4em;
+  }
+  .pin {
+    height: 1em;
+    width: 1em;
+    gap: 0.1em;
+  }
+  .btn {
+    color: white;
+    font-size: 1em;
+    margin-left: 4em;
+  }
+}
+
+/* Mobile screen styles */
+@media (max-width: 414px) {
+#menu{
+    display: flex;
+    gap: 0.2em;
+    flex-direction: column;
+  }
+  .menu{
+    width: 1em;
+
+  }
+  nav{
+    display: none;
+  }
+
+  .logo {
+    width: 7em;
+  }
+  ol {
+    font-size: 0.6em;
+  }
+  h1 {
+    font-size: 1.6em;
+  }
+  #intro {
+    font-size: 0.9em;
+  }
+  #about {
+    font-size: 0.7em;
+  }
+  #book {
+    font-size: 0.7em;
+  }
+  .box {
+    gap: 1em;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
+    /* width: 19em; */
+    width: 90%;
+    margin: 1em auto;
+
+  }
+  .intro {
+    height: 30em;
+  }
+
+  .box-image {
+    width: 4em;
+    margin-top: 0.4em;
+  }
+  h3 {
+    font-size: .8em;
+  }
+  .inside {
+    font-size: 0.7em;
+
+  }
+  .one {
+    height: 12em;
+    width: 19em;
+    /* margin-left: 2em; */
+  }
+  .two {
+    height: 12em;
+     width: 19em;
+    /* margin-left: 2em; */
+  }
+  .three {
+    height: 12em;
+     /* margin-left: 2em; */
+  width: 19em;
+  }
+  .aboutus-image{
+    display: none;
+  }
+  .us {
+    font-size: 1em;
+    text-align: center;
+  }
+  .info {
+    font-size: 0.9em;
+  }
+  .read {
+    font-size: 0.7em;
+  }
+  .aboutus {
+    margin-left: 2em;
+    margin-right: 2em;
+  }
+  #Thousands {
+    font-size: 1em;
+  }
+  .avatar-1 {
+    width: 100px;
+  }
+  .avatar-2 {
+    width: 70px;
+  }
+  #surgery {
+    font-size: 0.7em;
+  }
+  #lucy {
+    font-size: 0.9em;
+  }
+  
+  .dots {
+    margin-left: 9em;
+  }
+  .green {
+    height: 1em;
+    width: 1em;
+  }
+  .blue {
+    height: 1em;
+    width: 1em;
+  }
+  #hear {
+    font-size: 1em;
+  }
+  .patients{
+    width:90%
+  }
+  .form{
+    height: 30em;
+  }
+  textarea{
+    width: 95%;
+    height: 7em;
+    margin-left: 1em;
+  }
+  #name{
+width: 95%;
+    height: 3em;
+  
+     margin-left: 1em;
+  }
+  #email{
+width: 95%;
+    height: 3em;
+     margin-left: 1em;
+  }
+  #subject{
+    width: 95%;
+    height: 3em;
+     margin-left: 1em;
+  }
+  .btn{
+    font-size: 0.7em;
+     margin-left: 1em;
+  }
+  .images{
+    margin-left: 0.2em;
+  }
+  #medic{
+    width: 150px;
+  }
+  #down{
+width: 40px;
+  }
+  .social{
+    gap: 0.5em;
+  }
+  .links{
+    font-size: 1em;
+  }
+  .bottom p{
+font-size: 0.7em;
+  }
+  #location{
+    font-size: 0.7em;
+  }
+  .pin{
+    width: 20px;
+  }
+  .address{
+    gap: 0.5em;
+  }
+  
+  .final{
+    /* background-color: red; */
+    /* display: block; */
+    /* text-align: center; */
+    flex-direction: column;
+    gap: 2em;
+    
+    
+
+
+}
+}
+@media (max-width:360px) {
+  h1{
+    font-size: 1.5em;
+  }
+  .box{
+    /* background-color: red; */
+    margin-left: 0.5em;
+  }
+  .info{
+    font-size: 0.7em;
+  }
+  .dots{
+    margin-left: 7.5em;
+  }
+  .aboutus{
+    /* flex-direction: column; */
+  }
+  #medic{
+    width: 76px;
+  }
+  #down{
+    width: 16px;
+  }
+  
+  
+}
